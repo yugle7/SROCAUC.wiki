@@ -1,1 +1,1 @@
-Welcome to the SROCAUC wiki!
+Maximizing ROC AUC based on the size of training examples.
